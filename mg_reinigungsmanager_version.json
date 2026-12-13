@@ -1,8 +1,20 @@
 {
-  "version": "0.3.4",
-  "datum": "11.12.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-reinigung-updates/main/setups/MG_Reinigungsmanager_Setup_v0.3.4.exe",
+  "version": "0.4.0",
+  "datum": "13.12.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-reinigung-updates/main/setups/MG_Reinigungsmanager_Setup_v0.4.0.exe",
   "verlauf": [
+    {
+      "version": "0.4.0",
+      "datum": "13.12.2026",
+      "neu": [
+        "Rechnungen, Angebote und Mahnungen direkt per E-Mail senden – über das eigene Postfach, als Entwurf in Outlook oder als Datei",
+        "Alle offenen Monatsrechnungen mit einem Klick per E-Mail verschicken",
+        "Daten übernehmen: Kunden, Objekte und Mitarbeiter aus Excel oder CSV – mit Vorschau, doppelte werden übersprungen",
+        "Bedienungsanleitung mit Bildschirmfotos, auch als PDF",
+        "Weitere Übersetzungen für die Handy-Ansicht"
+      ],
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-reinigung-updates/main/setups/MG_Reinigungsmanager_Setup_v0.4.0.exe"
+    },
     {
       "version": "0.3.4",
       "datum": "11.12.2026",
