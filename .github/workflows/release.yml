@@ -1,0 +1,57 @@
+# Legt automatisch ein GitHub-Release an, sobald eine neue Version eingetragen ist.
+# Ablauf: neues Setup als setups/MG_Reinigungsmanager_Setup_v<VERSION>.exe hochladen und
+# mg_reinigungsmanager_version.json auf <VERSION> stellen -> dieses Skript legt Release v<VERSION> an.
+# Die Datei heißt im Release immer MG_Reinigungsmanager_Setup.exe, damit der Download-Knopf
+# (…/releases/latest/download/MG_Reinigungsmanager_Setup.exe) nie geändert werden muss.
+name: Release anlegen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "mg_reinigungsmanager_version.json"
+      - "setups/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Version lesen
+        id: v
+        run: |
+          VERSION=$(python3 -c "import json;print(json.load(open('mg_reinigungsmanager_version.json'))['version'])")
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "Version: $VERSION"
+
+      - name: Release anlegen (nur wenn es noch keins gibt)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.v.outputs.version }}
+        run: |
+          TAG="v$VERSION"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG gibt es schon - nichts zu tun."
+            exit 0
+          fi
+          SETUP="setups/MG_Reinigungsmanager_Setup_v$VERSION.exe"
+          if [ ! -f "$SETUP" ]; then
+            echo "::error::$SETUP fehlt - erst das Setup hochladen."
+            exit 1
+          fi
+          mkdir -p ausgabe
+          cp "$SETUP" ausgabe/MG_Reinigungsmanager_Setup.exe
+          python3 - <<'PY' > notizen.md
+          import json, os
+          v = json.load(open("mg_reinigungsmanager_version.json"))
+          neu = next((e.get("neu", []) for e in v.get("verlauf", []) if e.get("version") == os.environ["VERSION"]), [])
+          print("\n".join("- " + n for n in neu) or "Neue Version des MG Reinigungsmanagers.")
+          PY
+          gh release create "$TAG" ausgabe/MG_Reinigungsmanager_Setup.exe \
+            --title "MG Reinigungsmanager $VERSION" --notes-file notizen.md --latest
+          echo "Release $TAG angelegt."
