@@ -1,0 +1,18 @@
+{
+  "version": "0.3.4",
+  "datum": "11.12.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-reinigung-updates/main/setups/MG_Reinigungsmanager_Setup_v0.3.4.exe",
+  "verlauf": [
+    {
+      "version": "0.3.4",
+      "datum": "11.12.2026",
+      "neu": [
+        "Anmelden: Namen aus der Liste wählen, am Handy öffnet sich die Zahlentastatur für die PIN",
+        "Am Handy angemeldet bleiben (30 Tage) – auch nach dem QR-Scan keine PIN mehr nötig",
+        "Handy-Ansicht und Checklisten auf Polnisch, Rumänisch, Türkisch und Ukrainisch",
+        "Monatspauschale wird nur in Monaten abgerechnet, in denen der Auftrag läuft"
+      ],
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-reinigung-updates/main/setups/MG_Reinigungsmanager_Setup_v0.3.4.exe"
+    }
+  ]
+}
