@@ -1,7 +1,7 @@
 {
   "version": "0.4.0",
   "datum": "13.12.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-reinigung-updates/main/setups/MG_Reinigungsmanager_Setup_v0.4.0.exe",
+  "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.4.0/MG_Reinigungsmanager_Setup.exe",
   "verlauf": [
     {
       "version": "0.4.0",
@@ -13,7 +13,7 @@
         "Bedienungsanleitung mit Bildschirmfotos, auch als PDF",
         "Weitere Übersetzungen für die Handy-Ansicht"
       ],
-      "download": "https://raw.githubusercontent.com/mg-commerce/mg-reinigung-updates/main/setups/MG_Reinigungsmanager_Setup_v0.4.0.exe"
+      "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.4.0/MG_Reinigungsmanager_Setup.exe"
     },
     {
       "version": "0.3.4",
