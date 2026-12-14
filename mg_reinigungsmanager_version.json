@@ -1,8 +1,17 @@
 {
-  "version": "0.5.0",
+  "version": "0.5.1",
   "datum": "14.12.2026",
-  "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.5.0/MG_Reinigungsmanager_Setup.exe",
+  "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.5.1/MG_Reinigungsmanager_Setup.exe",
   "verlauf": [
+    {
+      "version": "0.5.1",
+      "datum": "14.12.2026",
+      "neu": [
+        "Angebot: „Kalkulation übernehmen“ ersetzt die vorhandene Preiszeile statt sie doppelt anzuhängen",
+        "Kalkulation: Richtwert wird aus der Objektart vorausgewählt; Wohnung/Haushalt 30 statt 60 m² je Stunde"
+      ],
+      "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.5.1/MG_Reinigungsmanager_Setup.exe"
+    },
     {
       "version": "0.5.0",
       "datum": "14.12.2026",
