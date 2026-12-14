@@ -1,8 +1,19 @@
 {
-  "version": "0.4.0",
-  "datum": "13.12.2026",
-  "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.4.0/MG_Reinigungsmanager_Setup.exe",
+  "version": "0.5.0",
+  "datum": "14.12.2026",
+  "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.5.0/MG_Reinigungsmanager_Setup.exe",
   "verlauf": [
+    {
+      "version": "0.5.0",
+      "datum": "14.12.2026",
+      "neu": [
+        "Kalkulation „Zusätzlich nach Stück“: WC, Teeküche, Duschen … mit Anzahl, Minuten und Rhythmus – kommt zur Flächenzeit dazu",
+        "Fläche des Objekts kommt automatisch aus den Räumen",
+        "Neue Anleitungen „So geht es nach Ihrer Bestellung“ und „Ihr erster Auftrag“ (Einstellungen › Hilfe & Fernwartung)",
+        "Kleine Fehlerbehebungen"
+      ],
+      "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.5.0/MG_Reinigungsmanager_Setup.exe"
+    },
     {
       "version": "0.4.0",
       "datum": "13.12.2026",
