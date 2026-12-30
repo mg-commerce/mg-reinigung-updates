@@ -1,8 +1,24 @@
 {
-  "version": "0.5.1",
-  "datum": "14.12.2026",
-  "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.5.1/MG_Reinigungsmanager_Setup.exe",
+  "version": "0.5.2",
+  "datum": "30.12.2026",
+  "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.5.2/MG_Reinigungsmanager_Setup.exe",
   "verlauf": [
+    {
+      "version": "0.5.2",
+      "datum": "30.12.2026",
+      "neu": [
+        "Menü in der Reihenfolge Ihrer Arbeit: Kunde, Objekt, Angebot, Auftrag, Planung, Rechnung",
+        "Angebote: neue Fassung nach einer Verhandlung, laufende und einmalige Beträge getrennt, vorbereitete Raumliste",
+        "Stunden nachtragen und korrigieren – auch durch das Büro; Urlaub lässt sich nicht mehr doppelt eintragen",
+        "Neue Mitarbeiter: Willkommensblatt mit Zugangsdaten, Geburtstage, Nachweise; beim Austritt werden die Einsätze frei",
+        "Lohn- und Preiserhöhungen mit „gültig ab“ im Voraus eintragen",
+        "Zuschläge für Nacht, Sonntag und Feiertag im Export fürs Lohnbüro",
+        "Rechnungen an andere Reinigungsfirmen ohne Umsatzsteuer (§ 13b)",
+        "Monatspauschale wird vor Vertragsbeginn nicht mehr berechnet",
+        "Deutlich schneller bei vielen Einsätzen, neue Anleitungen"
+      ],
+      "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.5.2/MG_Reinigungsmanager_Setup.exe"
+    },
     {
       "version": "0.5.1",
       "datum": "14.12.2026",
