@@ -1,7 +1,7 @@
 {
   "version": "0.5.2",
   "datum": "30.12.2026",
-  "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.5.2/MG_Reinigungsmanager_Setup.exe",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-reinigung-updates/main/setups/MG_Reinigungsmanager_Setup_v0.5.2.exe",
   "verlauf": [
     {
       "version": "0.5.2",
@@ -17,7 +17,7 @@
         "Monatspauschale wird vor Vertragsbeginn nicht mehr berechnet",
         "Deutlich schneller bei vielen Einsätzen, neue Anleitungen"
       ],
-      "download": "https://github.com/mg-commerce/mg-reinigung-updates/releases/download/v0.5.2/MG_Reinigungsmanager_Setup.exe"
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-reinigung-updates/main/setups/MG_Reinigungsmanager_Setup_v0.5.2.exe"
     },
     {
       "version": "0.5.1",
